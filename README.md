@@ -17,3 +17,13 @@ git push -u origin main
 git push -u origin Session1 Session2 Session3
 ```
 Замените `YOUR_USERNAME` на свой логин. Подключение к личному аккаунту GitHub выполнить из вашей среды разработки.
+## Сборка и запуск
+
+Требования: JDK 17, Android SDK 35 и доступ к интернету при первой сборке. В проекте закреплён Gradle 8.9.
+
+- Windows: `gradlew.bat assembleDebug`
+- macOS/Linux: `./gradlew assembleDebug`
+
+При первом запуске скрипт скачает Gradle 8.9 в каталог пользователя, затем Gradle загрузит необходимые Android-плагины и библиотеки. APK после успешной сборки появится в `app/build/outputs/apk/debug/app-debug.apk`.
+
+Примечание: `gradlew` и `gradlew.bat` в этом комплекте — лёгкие загрузчики Gradle, которые запускают саму дистрибуцию напрямую; стандартный `gradle-wrapper.jar` не используется.
